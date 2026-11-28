@@ -1,0 +1,12 @@
+{
+ "name": "socreach_diffusion_s778",
+ "last_step": 20000,
+ "checkpoints": [
+  4000,
+  8000,
+  12000,
+  16000,
+  20000
+ ],
+ "finished": "2026-11-28 19:08:29"
+}
