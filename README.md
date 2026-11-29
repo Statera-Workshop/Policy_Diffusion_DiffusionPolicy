@@ -25,8 +25,9 @@ Ubuntu, one RTX 4070 Laptop GPU (8 GB), Python 3.12, PyTorch 2.10+, LeRobot 0.7.
 | Run | Budget (steps) | Seeds | Final success, % (range) | Episodes | Final max coverage | Best success on the 50-episode curve, % (step) | Held-out loss: min (step) -> final |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `pusht_diffusion` | 20000 | 2 | 36.0% (4.0) | 50 | 0.874 (0.029) | 36.0 (20000) | 0.042 (3500) -> 0.142 |
+| `pusht_diffusion_60k` | 60000 | 2 | 40.0% (5.0) | 200 | 0.873 (0.018) | 46.0 (57500) | 0.043 (4500) -> 0.257 |
 
-
+**Finding.** Converges on PushT with both seeds and both budgets: 36.0 % success at 20000 steps (50 episodes) and 40.0 % at 60000 steps (200 episodes), max coverage 0.87. The held-out denoising loss reaches its minimum early (0.043) and then rises to 0.257 while closed-loop success keeps improving: on a 206-episode dataset the denoising loss is not a convergence measure for the policy; the closed-loop curve is.
 
 ### SoC-Reach language grounding (200 scenes, last checkpoint)
 
@@ -42,12 +43,12 @@ Ubuntu, one RTX 4070 Laptop GPU (8 GB), Python 3.12, PyTorch 2.10+, LeRobot 0.7.
 
 ## Weights
 
-Release **v1.0** (2 files, SHA-256 in `SHA256SUMS.txt`): `pusht_diffusion_s777.tar`, `pusht_diffusion_s778.tar` - the LeRobot `pretrained_model` folder of the last checkpoint (20000 steps), including the normaliser statistics.
+Release **v1.0** (2 files, SHA-256 in `SHA256SUMS.txt`): `pusht_diffusion_s777_60k.tar`, `pusht_diffusion_s778_60k.tar` - the LeRobot `pretrained_model` folder of the last checkpoint (60000 steps), including the normaliser statistics.
 
 ```python
-import tarfile; tarfile.open('pusht_diffusion_s777.tar').extractall('.')
+import tarfile; tarfile.open('pusht_diffusion_s777_60k.tar').extractall('.')
 from lerobot.policies.factory import get_policy_class
-policy = get_policy_class('diffusion').from_pretrained('pusht_diffusion_s777')
+policy = get_policy_class('diffusion').from_pretrained('pusht_diffusion_s777_60k')
 ```
 
 **Licence.** Code, documentation and the released weights of this repository: Apache-2.0 (`LICENSE`, `NOTICE`). LeRobot (used unchanged, not included) is Apache-2.0; PushT data MIT. See THIRD_PARTY.md.
@@ -57,7 +58,7 @@ policy = get_policy_class('diffusion').from_pretrained('pusht_diffusion_s777')
 ```bash
 bash code/setup_env.sh
 python code/tensor_test_lerobot.py --name diffusion_pusht --type diffusion --repo lerobot/pusht
-bash code/run_lerobot.sh pusht_diffusion_s777 --policy.type=diffusion --dataset.repo_id=lerobot/pusht --dataset.eval_split=0.1 --steps=20000 --seed=777 --env_eval_freq=0
+bash code/run_lerobot.sh pusht_diffusion_s777 --policy.type=diffusion --dataset.repo_id=lerobot/pusht --dataset.eval_split=0.1 --steps=60000 --seed=777 --env_eval_freq=0
 python code/eval_ckpts.py --run pusht_diffusion_s777
 ```
 Exact arguments of every run: `results/runs/<run>/train_config.json`.

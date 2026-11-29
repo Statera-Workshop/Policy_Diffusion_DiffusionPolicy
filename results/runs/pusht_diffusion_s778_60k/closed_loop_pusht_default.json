@@ -1,0 +1,182 @@
+[
+ {
+  "tag": "",
+  "extra": "",
+  "step": 5000,
+  "pc_success": 0.0,
+  "pc_success_ci95": [
+   0.0,
+   7.134759913335868
+  ],
+  "avg_sum_reward": 55.85417620390653,
+  "avg_max_reward": 0.48947511907666924,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 154.2
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 10000,
+  "pc_success": 6.0,
+  "pc_success_ci95": [
+   2.0614970348973984,
+   16.21709168883817
+  ],
+  "avg_sum_reward": 90.09881774769863,
+  "avg_max_reward": 0.6978362788964296,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 153.4
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 15000,
+  "pc_success": 12.0,
+  "pc_success_ci95": [
+   5.617600150932277,
+   23.804817383202987
+  ],
+  "avg_sum_reward": 98.4386241388321,
+  "avg_max_reward": 0.702709823101759,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 149.8
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 20000,
+  "pc_success": 20.0,
+  "pc_success_ci95": [
+   11.243750015776111,
+   33.037105932225415
+  ],
+  "avg_sum_reward": 105.81050752520561,
+  "avg_max_reward": 0.7866819401457906,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 147.6
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 25000,
+  "pc_success": 30.0,
+  "pc_success_ci95": [
+   19.10355350088095,
+   43.7503504644534
+  ],
+  "avg_sum_reward": 110.87092557907104,
+  "avg_max_reward": 0.8734122470021248,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 147.2
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 30000,
+  "pc_success": 22.0,
+  "pc_success_ci95": [
+   12.753915970214418,
+   35.24154958125367
+  ],
+  "avg_sum_reward": 101.87386353850364,
+  "avg_max_reward": 0.8256076502799988,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 146.3
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 35000,
+  "pc_success": 34.0,
+  "pc_success_ci95": [
+   22.43694922250009,
+   47.84617394976739
+  ],
+  "avg_sum_reward": 116.39042989730835,
+  "avg_max_reward": 0.8795845812559128,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 146.4
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 40000,
+  "pc_success": 40.0,
+  "pc_success_ci95": [
+   27.608389730256544,
+   53.81856225241063
+  ],
+  "avg_sum_reward": 114.34239555358887,
+  "avg_max_reward": 0.9245064246654511,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 144.4
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 45000,
+  "pc_success": 22.0,
+  "pc_success_ci95": [
+   12.753915970214418,
+   35.24154958125367
+  ],
+  "avg_sum_reward": 125.5882604330778,
+  "avg_max_reward": 0.9275155389308929,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 145.8
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 50000,
+  "pc_success": 26.0,
+  "pc_success_ci95": [
+   15.87152749355239,
+   39.553157264848835
+  ],
+  "avg_sum_reward": 117.92223071172833,
+  "avg_max_reward": 0.8485711185075343,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 146.9
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 55000,
+  "pc_success": 48.0,
+  "pc_success_ci95": [
+   34.797135286578055,
+   61.48825510995538
+  ],
+  "avg_sum_reward": 115.76248173236847,
+  "avg_max_reward": 0.9024449607729912,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 144.5
+ },
+ {
+  "tag": "",
+  "extra": "",
+  "step": 60000,
+  "pc_success": 28.000000000000004,
+  "pc_success_ci95": [
+   17.474170665911227,
+   41.66512369595657
+  ],
+  "avg_sum_reward": 113.25025582313538,
+  "avg_max_reward": 0.8835292887687684,
+  "n_episodes": 50,
+  "eval_seed": 100000,
+  "sec": 144.1
+ }
+]
