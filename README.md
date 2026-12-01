@@ -43,7 +43,7 @@ Ubuntu, one RTX 4070 Laptop GPU (8 GB), Python 3.12, PyTorch 2.10+, LeRobot 0.7.
 
 ## Weights
 
-Release **v1.0** (2 files, SHA-256 in `SHA256SUMS.txt`): `pusht_diffusion_s777_60k.tar`, `pusht_diffusion_s778_60k.tar` - the LeRobot `pretrained_model` folder of the last checkpoint (60000 steps), including the normaliser statistics.
+Release **v1.0** (2 files, SHA-256 in `SHA256SUMS.txt`): `pusht_diffusion_s777_60k.tar` (60000 steps), `pusht_diffusion_s778_60k.tar` (60000 steps) - the LeRobot `pretrained_model` folder of the last checkpoint, including the normaliser statistics.
 
 ```python
 import tarfile; tarfile.open('pusht_diffusion_s777_60k.tar').extractall('.')
